@@ -1,0 +1,16 @@
+{
+  "name": "بُنيان — Bunyan ERP",
+  "short_name": "Bunyan ERP",
+  "description": "Bilingual Offline-First ERP, POS, Inventory, Quotations, Returns & Delivery Notes",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A5F",
+  "icons": [
+    {
+      "src": "./bunyan-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
