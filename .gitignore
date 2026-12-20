@@ -1,0 +1,21 @@
+
+# Mandatory Secrets & Signing Protection
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*signing-info*
+signing/keys/
+security_keys/
+*.aab
+*.apk
+*.idsig
+.env
+.env.*
+!.env.example
+admin-and-env-info.txt
+مهم_جداً_لا_غنى_عنه/
+التحديثات المستقبلية والباسورد/
+الكلمات السرية ومفاتيح التحديثات المستقبلية/
+ملفات البيئة السرية/
