@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bunyan-erp-demo-v3';
+const CACHE_NAME = 'bunyan-erp-demo-v3.1';
 const APP_SHELL_ASSETS = [
   './',
   './index.html',

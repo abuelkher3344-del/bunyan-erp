@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1E3A5F" />
+    <meta name="theme-color" content="#14533c" />
     <title>بُنيان — Bunyan ERP</title>
     <link rel="icon" type="image/svg+xml" href="./bunyan-icon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -16,7 +16,19 @@
     <script>
       (function () {
         try {
-          var t = localStorage.getItem('bunyan_erp_theme');
+          var cfg = window.__BUNYAN_TENANT_CONFIG__ || {};
+          var params = new URLSearchParams(window.location.search);
+          var isDemo =
+            window.__BUNYAN_APP_MODE__ === 'demo' ||
+            cfg.appMode === 'demo' ||
+            (params.get('mode') || '').toLowerCase() === 'demo' ||
+            params.get('demo') === '1';
+          var tenantId = isDemo
+            ? 'TEN-BUNYAN-DEMO'
+            : (cfg.tenantId || params.get('tenant') || localStorage.getItem('bunyan_active_tenant_id') || 'TEN-BUNYAN-MAIN');
+          tenantId = String(tenantId).replace(/[^A-Za-z0-9_-]/g, '') || 'TEN-BUNYAN-MAIN';
+          var scopedTheme = localStorage.getItem('bunyan_erp_tenant_' + tenantId + ':theme');
+          var t = scopedTheme || localStorage.getItem('bunyan_erp_theme');
           if (t === 'dark') {
             document.documentElement.classList.add('dark');
             document.documentElement.setAttribute('data-theme', 'dark');
@@ -27,10 +39,10 @@
       })();
     </script>
     <script src="./tenant-config.js"></script>
-    <script type="module" crossorigin src="./assets/index-P4p4aJvz.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-gBzYGikr.css">
+    <script type="module" crossorigin src="./assets/index-CS1h-BLN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-VGj53fK_.css">
   </head>
-  <body class="bg-[#F8FAFC] text-[#1E293B] antialiased transition-colors duration-200">
+  <body class="bg-[#f6f8f7] text-[#14221c] antialiased transition-colors duration-200">
     <div id="root"></div>
   </body>
 </html>

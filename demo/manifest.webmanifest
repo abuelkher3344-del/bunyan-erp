@@ -1,11 +1,11 @@
 {
   "name": "بُنيان — Bunyan ERP",
   "short_name": "Bunyan ERP",
-  "description": "Bilingual Offline-First ERP, POS, Inventory, Quotations, Returns & Delivery Notes",
+  "description": "نظام محاسبي وإداري متكامل يعمل أونلاين وأوفلاين مع عزل صارم بين العملاء وفواتير ضريبية ZATCA QR",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F8FAFC",
-  "theme_color": "#1E3A5F",
+  "background_color": "#f6f8f7",
+  "theme_color": "#14533c",
   "icons": [
     {
       "src": "./bunyan-icon.svg",
