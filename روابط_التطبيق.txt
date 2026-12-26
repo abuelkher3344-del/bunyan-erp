@@ -1,9 +1,9 @@
-لينك الموبايل: https://abuelkher3344-del.github.io/bunyan-erp/ (PWA + نسخة أوفلاين Bunyan-ERP-Mobile-Offline.html — لم يُبنَ ملف AAB بعد)
+﻿لينك الموبايل: https://abuelkher3344-del.github.io/bunyan-erp/ (PWA + نسخة أوفلاين Bunyan-ERP-Mobile-Offline.html — لم يُبنَ ملف AAB بعد)
 لينك الكمبيوتر: https://abuelkher3344-del.github.io/bunyan-erp/ (+ نسخة USB Portable ومثبّت العميل داخل النشر النهائي والـ AAB)
 لينك التجربة: https://abuelkher3344-del.github.io/bunyan-erp/demo/ (+ نسخة Demo أوفلاين داخل النشر النهائي والـ AAB\01-Demo-Preview)
 
 ================================================================================
-بيانات إضافية — بُنيان (Bunyan ERP v3.1.0)
+بيانات إضافية — بُنيان (Bunyan ERP v3.2.0)
 ================================================================================
 - مستودع GitHub: https://github.com/abuelkher3344-del/bunyan-erp
 - سياسة الخصوصية: https://abuelkher3344-del.github.io/bunyan-erp/privacy.html
